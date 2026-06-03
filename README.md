@@ -1,0 +1,3 @@
+# Weinberglied
+
+Gnade mit euch und Friede von Gott, dem Vater, und von Jesus Christus, unserem Herrn! Liebe Schwestern und Brüder in Jesus Christus, Kommt mit mir, ins alte Israel. Kommt mit mir auf den Markt, an einem sonnigen Tag -- v…
